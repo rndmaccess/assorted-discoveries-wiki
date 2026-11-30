@@ -287,7 +287,7 @@ const documents = [
     {
         id: 28,
         title: 'hostile plushies',
-        keywords: '',
+        keywords: 'hoglin zoglin vex creeper phantom guardian skeleton cave spider zombie',
         description: 'Decorate your world and collect them all! Learn how to find and craft over ninety ' +
             'unique plushies. View full block properties and common mechanics.',
         link: './hostile_plushies.html',
@@ -296,7 +296,7 @@ const documents = [
     {
         id: 29,
         title: 'neutral plushies',
-        keywords: '',
+        keywords: 'enderman',
         description: 'Decorate your world and collect them all! Learn how to find and craft over ninety ' +
             'unique plushies. View full block properties and common mechanics.',
         link: './neutral_plushies.html',
@@ -305,7 +305,7 @@ const documents = [
     {
         id: 30,
         title: 'passive plushies',
-        keywords: '',
+        keywords: 'allay cat cow red brown mooshroom sheep strider glow squid',
         description: 'Decorate your world and collect them all! Learn how to find and craft over ninety ' +
             'unique plushies. View full block properties and common mechanics.',
         link: './passive_plushies.html',
