@@ -305,7 +305,7 @@ const documents = [
     {
         id: 30,
         title: 'passive plushies',
-        keywords: 'allay cat cow red brown mooshroom sheep strider glow squid',
+        keywords: 'allay cat cow red brown mooshroom sheep shivering strider glow squid',
         description: 'Decorate your world and collect them all! Learn how to find and craft over ninety ' +
             'unique plushies. View full block properties and common mechanics.',
         link: './passive_plushies.html',
