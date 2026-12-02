@@ -24,10 +24,10 @@ import smokyQuartzTileWall from '../item_block_img/smoky_quartz_tile_wall_item.w
 import { createRecipeCycle } from "./page_util";
 
 const craftingLists = {
-    "smoky_quartz_block": [ smokyQuartzBlock, smokyQuartzBricks, smoothSmokyQuartz ],
-    "smoky_quartz_slab": [ smokyQuartzSlab, smokyQuartzBrickSlab, smoothSmokyQuartzSlab ],
-    "smoky_quartz_stairs": [ smokyQuartzStairs, smokyQuartzBrickStairs, smoothSmokyQuartzStairs ],
-    "smoky_quartz_wall": [ smokyQuartzWall, smokyQuartzBrickWall, smoothSmokyQuartzWall ],
+    "smoky_quartz_block": [ smokyQuartzBlock, smokyQuartzBricks, smoothSmokyQuartz, smokyQuartzTiles ],
+    "smoky_quartz_slab": [ smokyQuartzSlab, smokyQuartzBrickSlab, smoothSmokyQuartzSlab, smokyQuartzTileSlab ],
+    "smoky_quartz_stairs": [ smokyQuartzStairs, smokyQuartzBrickStairs, smoothSmokyQuartzStairs, smokyQuartzTileStairs ],
+    "smoky_quartz_wall": [ smokyQuartzWall, smokyQuartzBrickWall, smoothSmokyQuartzWall, smokyQuartzTileWall ],
     "smoky_quartz_block_result": [ smokyQuartzBricks, smokyQuartzTiles, chiseledSmokyQuartz, smokyQuartzPillar ],
     "smoky_quartz_block_variant_result": [
         { "src": smokyQuartzBrickSlab, "count": "2" },
