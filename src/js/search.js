@@ -331,7 +331,7 @@ const documents = [
     {
         id: 33,
         title: 'smoky quartz blocks',
-        keywords: 'nether brick smooth pillar tiles block of',
+        keywords: 'nether brick smooth pillar tiles chiseled block of',
         description: 'Discover smoky quartz blocks. ' +
             'Learn how to craft smoky quartz blocks, bricks, chiseled, pillars, smooth, and their variants.',
         link: './smoky_quartz_blocks.html',
