@@ -141,7 +141,7 @@ const documents = [
     {
         id: 12,
         title: 'nether berries',
-        keywords: 'cindersnap frostbite berry',
+        keywords: 'cindersnap frostbite berry bush',
         description: 'Forage the Nether for frostbite and cindersnap berries! ' +
             'Learn where to find these bushes in warped and crimson forests, harvest them, and use them.',
         link: './nether_berries.html',
@@ -150,7 +150,7 @@ const documents = [
     {
         id: 13,
         title: 'spruce cone',
-        keywords: 'cones forest\'s bounty forest',
+        keywords: 'cones forest\'s bounty',
         description: 'Forage for spruce cones and create the forest\'s bounty! ' +
             'Learn how to collect this food item from spruce trees and check out all recipes.',
         link: './spruce_cone.html',
@@ -159,7 +159,7 @@ const documents = [
     {
         id: 14,
         title: 'forest\'s bounty',
-        keywords: 'spruce cone cones forest',
+        keywords: 'spruce cone cones',
         description: 'Feast on forest\'s bounty! Learn how to combine spruce cones and other raw ' +
             'ingredients to craft this food item. View all food properties.',
         link: './forests_bounty.html',
@@ -333,14 +333,14 @@ const documents = [
         title: 'smoky quartz blocks',
         keywords: 'nether brick smooth pillar tiles chiseled block of',
         description: 'Discover smoky quartz blocks. ' +
-            'Learn how to craft smoky quartz blocks, bricks, chiseled, pillars, smooth, and their variants.',
+            'Learn how to craft a Block of smoky quartz, along with its brick, pillar, tile, chiseled, smooth forms, plus all variants.',
         link: './smoky_quartz_blocks.html',
         img: smokyQuartzBlock,
     },
     {
         id: 34,
         title: 'blueberries',
-        keywords: '',
+        keywords: 'bush',
         description: 'Forage the overworld for blueberries! Learn where to find ' +
             'these bushes in forests, how to harvest them, and use them.',
         link: './blueberries.html',
@@ -370,7 +370,7 @@ export const getSearchResults = (query) => {
         fuzzy: 0.2    // allow minor misspellings
     };
 
-    const words = query.trim().toLowerCase().split(/\s+/);
+    const words = query.trim().toLowerCase().split(/\s+/); // Split on whitespace
     const ofIndex = words.indexOf('of');
 
     // Return no results if the user types 'pillar of smoky quartz', but accept 'block of smoky quartz'.
