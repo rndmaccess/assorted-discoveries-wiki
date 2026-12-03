@@ -34,6 +34,7 @@ import smokyQuartzBlock from '../block_img/smoky_quartz_block.webp';
 import blueberries from '../item_img/blueberries.png';
 import blueberryJuice from '../item_img/blueberry_juice.png';
 import quartzTiles from '../block_img/quartz_tiles.webp'
+import friedEgg from '../item_img/fried_egg.png'
 
 let miniSearch = new MiniSearch({
     fields: ['title', 'keywords'],
@@ -364,6 +365,14 @@ const documents = [
             'new variants for the quartz bricks, smooth quartz, and blocks of quartz.',
         link: './quartz_blocks.html',
         img: quartzTiles,
+    },
+    {
+        id: 37,
+        title: 'fried egg',
+        keywords: '',
+        description: 'Discover a new use for Minecraft\'s eggs! Learn how to cook eggs into fried eggs.',
+        link: './fried_egg.html',
+        img: friedEgg,
     },
 ];
 
