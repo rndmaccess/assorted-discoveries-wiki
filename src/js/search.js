@@ -33,6 +33,7 @@ import smokyQuartz from '../item_img/smoky_quartz.png';
 import smokyQuartzBlock from '../block_img/smoky_quartz_block.webp';
 import blueberries from '../item_img/blueberries.png';
 import blueberryJuice from '../item_img/blueberry_juice.png';
+import quartzTiles from '../block_img/quartz_tiles.webp'
 
 let miniSearch = new MiniSearch({
     fields: ['title', 'keywords'],
@@ -354,7 +355,16 @@ const documents = [
             'View full food properties and crafting guides.',
         link: './berry_juices.html',
         img: blueberryJuice,
-    }
+    },
+    {
+        id: 36,
+        title: 'quartz blocks',
+        keywords: 'nether brick smooth pillar tiles chiseled block of',
+        description: 'Discover quartz blocks! Learn how to craft quartz tiles, plus all variants and ' +
+            'new variants for the quartz bricks, smooth quartz, and blocks of quartz.',
+        link: './quartz_blocks.html',
+        img: quartzTiles,
+    },
 ];
 
 miniSearch.addAll(documents);
