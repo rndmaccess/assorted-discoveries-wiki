@@ -6,6 +6,10 @@ html, body {
     min-height: 100vh;
 }
 
+p {
+    text-wrap: pretty; /* Prevent orphans */
+}
+
 /* Styled links */
 a { text-decoration: none; }
 a:link { color: #73A5C6; }
