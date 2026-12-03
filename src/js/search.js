@@ -331,7 +331,7 @@ const documents = [
     {
         id: 33,
         title: 'smoky quartz blocks',
-        keywords: 'nether brick smooth pillar',
+        keywords: 'nether brick smooth pillar tiles block of',
         description: 'Discover smoky quartz blocks. ' +
             'Learn how to craft smoky quartz blocks, bricks, chiseled, pillars, smooth, and their variants.',
         link: './smoky_quartz_blocks.html',
@@ -369,6 +369,14 @@ export const getSearchResults = (query) => {
         },
         fuzzy: 0.2    // allow minor misspellings
     };
+
+    const words = query.trim().toLowerCase().split(/\s+/);
+    const ofIndex = words.indexOf('of');
+
+    // Return no results if the user types 'pillar of smoky quartz', but accept 'block of smoky quartz'.
+    if (ofIndex !== -1 && words[ofIndex - 1] !== 'block') {
+        return [];
+    }
     return miniSearch.search(query, searchOptions);
 }
 
