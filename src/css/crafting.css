@@ -129,6 +129,7 @@
     z-index: 3;
     height: auto;
     transform: translate(-50%, -50%);
+    font-size: 1.5rem;
 }
 
 /* Furnace Styles */
@@ -194,13 +195,17 @@
     z-index: 3;
     left: 356px;
     top: 152px;
+    font-size: 1.5rem;
 }
 
 /* Desktops */
 @media (min-width: 1280px) {
-    /* Recipe Styles */
-    .recipe-container p {
-        
+    .crafting-result-count {
+        font-size: 1rem;
+    }
+
+    .stonecutter-count {
+        font-size: 1rem;
     }
 
     .recipe-item {
@@ -259,3 +264,4 @@
         top: 77px;
     }
 }
+
