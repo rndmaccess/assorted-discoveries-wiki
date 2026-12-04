@@ -12,7 +12,7 @@ import frostbiteBerries from '../item_img/frostbite_berries.png';
 import { createRecipeCycle } from "./page_util";
 
 const craftingLists = {
-    "egg": [ normalEgg, blueEgg, brownEgg ],
+    "eggs": [ normalEgg, blueEgg, brownEgg ],
     "berries": [ glowBerries, sweetBerries, blueberries, cindersnapBerries, frostbiteBerries ]
 }
 
