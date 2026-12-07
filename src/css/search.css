@@ -19,7 +19,7 @@
     align-items: center;
     text-align: center;
     gap: 16px;
-    min-width: 400px;
+    width: 90%;
 
     justify-content: space-between;
 
