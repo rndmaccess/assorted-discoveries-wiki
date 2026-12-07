@@ -370,10 +370,12 @@ table {
     justify-content: center;
 
     /* General layout properties for inline renders */
+    flex: 1;
+    min-width: min-content;
     aspect-ratio: 1 / 1;
     padding: 0.5rem;
     align-self: flex-start;
-    font-size: 1.5rem;
+    font-size: 1rem;
 }
 
 .boxed-inline-display .boxed-render {
