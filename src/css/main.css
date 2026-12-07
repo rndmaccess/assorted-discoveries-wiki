@@ -360,7 +360,6 @@ table {
 
 .inline-render {
     margin: 0;
-    padding: 1rem;
 }
 
 .boxed-inline-display .inline-render {
@@ -373,7 +372,6 @@ table {
     flex: 1;
     min-width: min-content;
     aspect-ratio: 1 / 1;
-    padding: 0.5rem;
     align-self: flex-start;
     font-size: 1rem;
 }
