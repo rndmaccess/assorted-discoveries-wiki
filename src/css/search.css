@@ -19,7 +19,7 @@
     align-items: center;
     text-align: center;
     gap: 16px;
-    width: 90%;
+    width: 100%;
 
     justify-content: space-between;
 
@@ -30,7 +30,7 @@
 
 .result-img {
     image-rendering: pixelated;
-    width: 160px;
+    width: 80px;
     flex-shrink: 0; /* Ensures container never shrinks the graphic */
 }
 
@@ -67,5 +67,12 @@
         flex-direction: column;
         justify-content: center;
         align-items: center;
+    }
+}
+
+/* Desktops */
+@media (min-width: 1280px) {
+    .result-img {
+        width: 160px;
     }
 }
