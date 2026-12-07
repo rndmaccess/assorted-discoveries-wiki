@@ -398,14 +398,6 @@ export const getSearchResults = (query) => {
         },
         fuzzy: 0.2    // allow minor misspellings
     };
-
-    const words = query.trim().toLowerCase().split(/\s+/); // Split on whitespace
-    const ofIndex = words.indexOf('of');
-
-    // Return no results if the user types 'pillar of smoky quartz', but accept 'block of smoky quartz'.
-    if (ofIndex !== -1 && words[ofIndex - 1] !== 'block') {
-        return [];
-    }
     return miniSearch.search(query, searchOptions);
 }
 
