@@ -13,7 +13,7 @@
     place-content: center;
 }
 
-.crafting-result {
+.search-result {
     display: flex;
     flex-direction: row;
     align-items: center;
