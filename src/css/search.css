@@ -63,6 +63,13 @@ input[type="search"]::-webkit-search-cancel-button {
     cursor: pointer;
 }
 
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 1000px #363636 inset; /* Autofill input hover background color. */
+    -webkit-text-fill-color: #F5F5F5; /* Autofill hover text color (matches input). */
+}
+
 /* Show it natively only if scripting (JS) is active */
 @media (scripting: enabled) {
     .search-container {

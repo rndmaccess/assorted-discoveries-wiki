@@ -196,7 +196,7 @@ a:hover {
 }
 
 .sidebar tbody tr:nth-child(even) {
-    background-color: #252525; /* Use a shade slightly lighter or darker than your main background */
+    background-color: #252525; /* Slightly darker than the main background */
 }
 
 .table-container {
@@ -292,7 +292,7 @@ table {
     display: flex;
     flex-wrap: wrap; /* Wraps tags to next line if space is tight */
     gap: 8px;
-    font-family: 'Courier New', monospace; /* Professional dev look */
+    font-family: 'Courier New', monospace;
 }
 
 .extra-gap {
