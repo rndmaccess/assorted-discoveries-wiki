@@ -36,6 +36,7 @@ import blueberryJuice from '../item_img/blueberry_juice.png';
 import quartzTiles from '../block_img/quartz_tiles.webp';
 import friedEgg from '../item_img/fried_egg.png';
 import pudding from '../item_img/pudding.png';
+import purpleMushroom from '../block_img/purple_mushroom.webp'
 
 let miniSearch = new MiniSearch({
     fields: ['title', 'keywords'],
@@ -383,6 +384,15 @@ const documents = [
             'plus view their hunger and saturation stats.',
         link: './puddings.html',
         img: pudding,
+    },
+    {
+        id: 39,
+        title: 'purple mushroom',
+        keywords: 'block crate potted',
+        description: 'Discover a new bouncy mushroom! Learn where to find big and little ' +
+            'purple mushrooms, how to craft them into crates, and how to grow more.',
+        link: './purple_mushroom.html',
+        img: purpleMushroom,
     },
 ];
 
