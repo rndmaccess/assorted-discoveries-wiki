@@ -394,6 +394,14 @@ const documents = [
         link: './purple_mushroom.html',
         img: purpleMushroom,
     },
+    {
+        id: 40,
+        title: 'noodle soup',
+        keywords: 'block crate potted',
+        description: 'Discover a dish! Learn how to craft noodle soup and view their hunger and saturation stats.',
+        link: './noodle_soup.html',
+        img: purpleMushroom,
+    },
 ];
 
 miniSearch.addAll(documents);
