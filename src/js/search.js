@@ -36,7 +36,9 @@ import blueberryJuice from '../item_img/blueberry_juice.png';
 import quartzTiles from '../block_img/quartz_tiles.webp';
 import friedEgg from '../item_img/fried_egg.png';
 import pudding from '../item_img/pudding.png';
-import purpleMushroom from '../block_img/purple_mushroom.webp'
+import purpleMushroom from '../block_img/purple_mushroom.webp';
+import noodleSoup from '../item_img/noodle_soup.png';
+import hoglinStew from '../item_img/hoglin_stew.png';
 
 let miniSearch = new MiniSearch({
     fields: ['title', 'keywords'],
@@ -398,9 +400,17 @@ const documents = [
         id: 40,
         title: 'noodle soup',
         keywords: 'block crate potted',
-        description: 'Discover a dish! Learn how to craft noodle soup and view their hunger and saturation stats.',
+        description: 'Discover a new dish! Learn how to craft noodle soup and view their hunger and saturation stats.',
         link: './noodle_soup.html',
-        img: purpleMushroom,
+        img: noodleSoup,
+    },
+    {
+        id: 41,
+        title: 'hoglin stew',
+        keywords: '',
+        description: 'Discover a new dish! Learn how to craft hoglin stew and view their hunger and saturation stats.',
+        link: './hoglin_stew.html',
+        img: hoglinStew,
     },
 ];
 
