@@ -58,6 +58,11 @@
     padding-bottom: 1rem;
 }
 
+input[type="search"]::-webkit-search-cancel-button {
+    filter: brightness(0) invert(1) opacity(0.9); /* 90% pure white */
+    cursor: pointer;
+}
+
 /* Show it natively only if scripting (JS) is active */
 @media (scripting: enabled) {
     .search-container {
