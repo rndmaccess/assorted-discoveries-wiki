@@ -81,8 +81,8 @@ input:-webkit-autofill:focus {
     }
 }
 
-/* Desktops */
-@media (min-width: 1280px) {
+/* Large and small desktops */
+@media (min-width: 1024px) {
     .result-img {
         width: 160px;
     }
