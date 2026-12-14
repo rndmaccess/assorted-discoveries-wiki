@@ -188,7 +188,11 @@ a:hover {
     flex-wrap: wrap;
 }
 
-.infobox table td {
+.infobox table th {
+    font-weight: 600;
+}
+
+.infobox table td, .infobox table th {
     display: block;
     /* 150px base; grows to fill space or shrinks and wraps when needed */
     flex: 1 1 150px;
