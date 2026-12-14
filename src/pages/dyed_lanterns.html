@@ -24,6 +24,92 @@
         </header>
         <main class="main-content">
             <div class="top-content-wrapper">
+                <div class="infobox">
+                    <div class="gallery-container">
+                        <h1 class="main-title">Dyed Lanterns</h1>
+                        <div id="image-changer-panel">
+                            <div class="button-container">
+                                <button class="menu-btn selected" data-type="white">White</button>
+                                <button class="menu-btn" data-type="light_gray">Light Gray</button>
+                                <button class="menu-btn" data-type="gray">Gray</button>
+                                <button class="menu-btn" data-type="black">Black</button>
+                                <button class="menu-btn" data-type="brown">Brown</button>
+                                <button class="menu-btn" data-type="red">Red</button>
+                                <button class="menu-btn" data-type="orange">Orange</button>
+                                <button class="menu-btn" data-type="yellow">Yellow</button>
+                                <button class="menu-btn" data-type="lime">Lime</button>
+                                <button class="menu-btn" data-type="green">Green</button>
+                                <button class="menu-btn" data-type="cyan">Cyan</button>
+                                <button class="menu-btn" data-type="light_blue">Light Blue</button>
+                                <button class="menu-btn" data-type="blue">Blue</button>
+                                <button class="menu-btn" data-type="purple">Purple</button>
+                                <button class="menu-btn" data-type="gray">Gray</button>
+                                <button class="menu-btn" data-type="magenta">Magenta</button>
+                                <button class="menu-btn" data-type="pink">Pink</button>
+                            </div>
+                            <figure class="gallery-container">
+                                <picture>
+                                    <!-- If the user wants reduced motion, show the static fallback -->
+                                    <source class="swappable-img" srcset="../block_img/white_lantern_static.webp"
+                                            media="(prefers-reduced-motion: reduce)">
+                                    <!-- Otherwise, serve the beautiful animated version -->
+                                    <img class="infobox-img swappable-img" src="../block_img/white_lantern_anim.webp"
+                                         alt="White lantern">
+                                </picture>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <table>
+                        <tbody>
+                        <tr>
+                            <td class="img-desc">Renewable</td>
+                            <td class="img-desc">Yes (Crafting)</td>
+                        </tr>
+                        <tr>
+                            <td class="img-desc">Stackable</td>
+                            <td class="img-desc">Yes (64)</td>
+                        </tr>
+                        <tr>
+                            <td class="img-desc">Waterloggable</td>
+                            <td class="img-desc">Yes</td>
+                        </tr>
+                        <tr>
+                            <td class="img-desc">Tool</td>
+                            <td class="img-desc">Any tool, but the pickaxe is the quickest!</td>
+                        </tr>
+                        <tr>
+                            <td class="img-desc">Blast Resistance</td>
+                            <td class="img-desc">3.5</td>
+                        </tr>
+                        <tr>
+                            <td class="img-desc">Hardness</td>
+                            <td class="img-desc">3.5</td>
+                        </tr>
+                        <tr>
+                            <td class="img-desc">Luminous</td>
+                            <td class="img-desc">Yes (15)</td>
+                        </tr>
+                        <tr>
+                            <td class="img-desc">Transparent</td>
+                            <td class="img-desc">Yes</td>
+                        </tr>
+                        <tr>
+                            <td class="img-desc">Flammable</td>
+                            <td class="img-desc">No</td>
+                        </tr>
+                        <tr>
+                            <td class="img-desc">Catches fire from lava</td>
+                            <td class="img-desc">No</td>
+                        </tr>
+                        <tr>
+                            <td class="img-desc">Note block instrument</td>
+                            <td class="img-desc">Default (Harp)</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+
                 <div class="content-left">
                     <h2>About</h2>
                     <p>
@@ -96,92 +182,6 @@
                             </li>
                         </ul>
                     </details>
-                </div>
-
-                <div class="sidebar">
-                    <div class="gallery-container">
-                        <h1 class="main-title">Dyed Lanterns</h1>
-                        <div id="image-changer-panel">
-                            <div class="button-container">
-                                <button class="menu-btn selected" data-type="white">White</button>
-                                <button class="menu-btn" data-type="light_gray">Light Gray</button>
-                                <button class="menu-btn" data-type="gray">Gray</button>
-                                <button class="menu-btn" data-type="black">Black</button>
-                                <button class="menu-btn" data-type="brown">Brown</button>
-                                <button class="menu-btn" data-type="red">Red</button>
-                                <button class="menu-btn" data-type="orange">Orange</button>
-                                <button class="menu-btn" data-type="yellow">Yellow</button>
-                                <button class="menu-btn" data-type="lime">Lime</button>
-                                <button class="menu-btn" data-type="green">Green</button>
-                                <button class="menu-btn" data-type="cyan">Cyan</button>
-                                <button class="menu-btn" data-type="light_blue">Light Blue</button>
-                                <button class="menu-btn" data-type="blue">Blue</button>
-                                <button class="menu-btn" data-type="purple">Purple</button>
-                                <button class="menu-btn" data-type="gray">Gray</button>
-                                <button class="menu-btn" data-type="magenta">Magenta</button>
-                                <button class="menu-btn" data-type="pink">Pink</button>
-                            </div>
-                            <figure class="gallery-container">
-                                <picture>
-                                    <!-- If the user wants reduced motion, show the static fallback -->
-                                    <source class="swappable-img" srcset="../block_img/white_lantern_static.webp"
-                                            media="(prefers-reduced-motion: reduce)">
-                                    <!-- Otherwise, serve the beautiful animated version -->
-                                    <img class="sidebar-img swappable-img" src="../block_img/white_lantern_anim.webp"
-                                         alt="White lantern">
-                                </picture>
-                            </figure>
-                        </div>
-                    </div>
-
-                    <table>
-                        <tbody>
-                        <tr>
-                            <td class="img-desc">Renewable</td>
-                            <td class="img-desc">Yes (Crafting)</td>
-                        </tr>
-                        <tr>
-                            <td class="img-desc">Stackable</td>
-                            <td class="img-desc">Yes (64)</td>
-                        </tr>
-                        <tr>
-                            <td class="img-desc">Waterloggable</td>
-                            <td class="img-desc">Yes</td>
-                        </tr>
-                        <tr>
-                            <td class="img-desc">Tool</td>
-                            <td class="img-desc">Any tool, but the pickaxe is the quickest!</td>
-                        </tr>
-                        <tr>
-                            <td class="img-desc">Blast Resistance</td>
-                            <td class="img-desc">3.5</td>
-                        </tr>
-                        <tr>
-                            <td class="img-desc">Hardness</td>
-                            <td class="img-desc">3.5</td>
-                        </tr>
-                        <tr>
-                            <td class="img-desc">Luminous</td>
-                            <td class="img-desc">Yes (15)</td>
-                        </tr>
-                        <tr>
-                            <td class="img-desc">Transparent</td>
-                            <td class="img-desc">Yes</td>
-                        </tr>
-                        <tr>
-                            <td class="img-desc">Flammable</td>
-                            <td class="img-desc">No</td>
-                        </tr>
-                        <tr>
-                            <td class="img-desc">Catches fire from lava</td>
-                            <td class="img-desc">No</td>
-                        </tr>
-                        <tr>
-                            <td class="img-desc">Note block instrument</td>
-                            <td class="img-desc">Default (Harp)</td>
-                        </tr>
-                        </tbody>
-                    </table>
                 </div>
             </div>
         </main>

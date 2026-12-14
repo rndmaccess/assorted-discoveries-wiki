@@ -135,7 +135,8 @@ a:hover {
     display: flex;
     justify-content: space-between;
 
-    flex-direction: column-reverse;
+    flex-direction: column;
+
     align-items: center; /* Center image on mobile */
 
     gap: 1rem;
@@ -147,7 +148,7 @@ a:hover {
     min-width: 50%;
 }
 
-.sidebar-img-container {
+.infobox-img-container {
     display: flex;
     flex-direction: column-reverse;
     flex-shrink: 0;
@@ -155,7 +156,7 @@ a:hover {
     padding: 0;
 }
 
-.sidebar-img {
+.infobox-img {
     display: block;
     margin: auto;
     width: 160px;
@@ -164,7 +165,7 @@ a:hover {
     filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.2));
 }
 
-.sidebar {
+.infobox {
     display: block;
     height: auto;
     outline: 1px solid #3c2a68;
@@ -178,16 +179,16 @@ a:hover {
     padding: 0.5rem 1rem 1rem 1rem;
 }
 
-.sidebar table {
+.infobox table {
     width: 100%;
 }
 
-.sidebar table tr {
+.infobox table tr {
     display: flex;
     flex-wrap: wrap;
 }
 
-.sidebar table td {
+.infobox table td {
     display: block;
     /* 150px base; grows to fill space or shrinks and wraps when needed */
     flex: 1 1 150px;
@@ -195,7 +196,7 @@ a:hover {
     box-sizing: border-box;
 }
 
-.sidebar tbody tr:nth-child(even) {
+.infobox tbody tr:nth-child(even) {
     background-color: #252525; /* Slightly darker than the main background */
 }
 
@@ -327,7 +328,7 @@ table {
     background-color: #555;
 }
 
-.sidebar-multi-display {
+.infobox-multi-display {
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -425,7 +426,7 @@ table {
 }
 
 .main-content {
-    /* Fills remaining space: 100% on mobile, 80% on desktop (sidebar takes 20%). */
+    /* Fills remaining space: 100% on mobile, 80% on desktop (infobox takes 20%). */
     flex: 1;
 }
 
@@ -480,12 +481,12 @@ dd {
     }
 
     .top-content-wrapper {
-        flex-direction: row;
+        flex-direction: row-reverse;
         align-items: flex-start;
         flex-shrink: 0;
     }
 
-    .sidebar {
+    .infobox {
         width: 35%;
     }
 
@@ -493,7 +494,7 @@ dd {
         position: sticky;
         flex-direction: column;
         width: 20%;
-        /* Prevents the sticky sidebar from cutting off; users can scroll links even on short screens */
+        /* Prevents the sticky navbar from cutting off; users can scroll links even on short screens */
         max-height: calc(100vh - 4rem);
         top: 2rem;
         align-self: flex-start;
