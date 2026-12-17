@@ -13,7 +13,6 @@ module.exports = {
         new CopyPlugin({
             patterns: [
                 { from: "src/favicon.png", to: "favicon.png"},
-                { from: "src/robots.txt", to: "robots.txt"},
                 { from: "src/sitemap.xml", to: "sitemap.xml"}
             ],
         }),
