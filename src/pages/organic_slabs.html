@@ -180,6 +180,10 @@
                         <dt>Podzol Slabs</dt>
                         <dd>If a podzol slab or podzol block is touching the dirt slab, it will instead become a podzol slab.</dd>
                     </dl>
+                    <p>
+                        For more information on adding valid spread sources for
+                        podzol and mycelium conversion, see <a href="#block-tags">Block tags</a>.
+                    </p>
 
                     <h3>Creating New Plants</h3>
                     <p>
@@ -244,6 +248,18 @@
                         <p>
                             Visit the <a href="./dirt_slabs.html">dirt slabs</a> page for more information.
                         </p>
+                    </details>
+                    <details class="collapsed-container">
+                        <summary class="collapsed">Block Tags</summary>
+
+                        <p id="block-tags">
+                            To expand the blocks that act as valid spread sources for converting dirt slabs
+                            into mycelium or podzol slabs, add your blocks to the following tags:
+                        </p>
+                        <ul>
+                            <li><code>#c:mycelium</code>: Blocks that dirt slabs recognize as bordering mycelium.</li>
+                            <li><code>#c:podzol</code>: Blocks that dirt slabs recognize as bordering podzol.</li>
+                        </ul>
                     </details>
                 </div>
             </article>

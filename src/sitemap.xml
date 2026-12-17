@@ -3,158 +3,223 @@
     <!-- Homepage -->
     <url>
         <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/</loc>
-        <lastmod>2026-08-31</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <priority>1.0</priority>
     </url>
     <!-- Subpages -->
     <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/bog_blossom.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/planter_boxes.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/rope_ladders.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/wolf_plushies.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/cat_plushies.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/wild_green_onions.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/green_onion_seeds.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/green_onion.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/organic_slabs.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/dirt_slabs.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/spruce_cone.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/forests_bounty.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/nether_forage_mixes.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/nether_berry_juices.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/wooden_walls.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/witchs_cradle_branch.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/witchs_cradle_soup.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/dyed_campfires.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/dyed_torches.html</loc>
-        <lastmod>2026-08-31</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/ender_plants.html</loc>
-        <lastmod>2026-09-09</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
         <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/bauxite.html</loc>
-        <lastmod>2026-09-14</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/decorative_blocks.html</loc>
-        <lastmod>2026-10-06</lastmod>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/farming_and_food.html</loc>
-        <lastmod>2026-10-06</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/bauxite_bricks.html</loc>
-        <lastmod>2026-10-06</lastmod>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/berry_juices.html</loc>
+        <lastmod>2026-12-17</lastmod>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/blood_kelp.html</loc>
-        <lastmod>2026-10-08</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/hostile_plushies.html</loc>
-        <lastmod>2026-10-09</lastmod>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/blueberries.html</loc>
+        <lastmod>2026-12-17</lastmod>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/neutral_plushies.html</loc>
-        <lastmod>2026-10-09</lastmod>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/bog_blossom.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/cat_plushies.html</loc>
+        <lastmod>2026-12-17</lastmod>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/cattail.html</loc>
-        <lastmod>2026-10-12</lastmod>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/decorative_blocks.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/dirt_path_slab.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/dirt_slabs.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/dried_blood_kelp.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/dyed_campfires.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/dyed_lanterns.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/dyed_torches.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/ender_plants.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/farming_and_food.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/forests_bounty.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/fried_egg.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/green_onion.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/green_onion_seeds.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/hoglin_stew.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/hostile_plushies.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/nether_berries.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/nether_berry_juices.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/nether_forage_mixes.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/neutral_plushies.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/noodle_soup.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/organic_slabs.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/passive_plushies.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/planter_boxes.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/puddings.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/purple_mushroom.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/quartz_blocks.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/rope_ladders.html</loc>
+        <lastmod>2026-12-17</lastmod>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/smoky_quartz.html</loc>
-        <lastmod>2026-10-21</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/smoky_quartz_blocks.html</loc>
-        <lastmod>2026-10-21</lastmod>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/spruce_cone.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/wild_green_onions.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/witchs_cradle_branch.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/witchs_cradle_soup.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/wolf_plushies.html</loc>
+        <lastmod>2026-12-17</lastmod>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://rndmaccess.github.io/assorted-discoveries-wiki/pages/wooden_walls.html</loc>
+        <lastmod>2026-12-17</lastmod>
         <priority>0.8</priority>
     </url>
 </urlset>
