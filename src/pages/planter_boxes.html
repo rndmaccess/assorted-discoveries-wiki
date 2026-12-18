@@ -106,7 +106,7 @@
                         <a href="https://minecraft.wiki/w/Farmland">wet farmland<span aria-hidden="true">↗</span></a>
                         or <a href="https://minecraft.wiki/w/Soul_Soil">soul soil<span aria-hidden="true">↗</span></a>.
                     </p>
-                    <h4>Overworld Planter Boxes:</h4>
+                    <h4>Overworld Planter Boxes</h4>
                     <ul>
                         <li><a href="https://minecraft.wiki/w/Wheat">wheat<span aria-hidden="true">↗</span></a></li>
                         <li><a href="https://minecraft.wiki/w/Carrot">carrots<span aria-hidden="true">↗</span></a></li>
@@ -129,7 +129,7 @@
                         <li><a href="https://minecraft.wiki/w/Nether_Sprouts">nether sprouts<span aria-hidden="true">↗</span></a></li>
                     </ul>
                     <p>
-                        Any plants added to the tags listed in the <a href="#tags">tags section</a> are also supported.
+                        Any plants added to the tags listed in the <a href="#block-tags">block tags section</a> are also supported.
                     </p>
                     <h3>Crafting</h3>
                     <details open class="collapsed-container">
@@ -328,30 +328,41 @@
                     </details>
 
                     <details class="collapsed-container">
-                        <summary class="collapsed">Tags</summary>
+                        <summary class="collapsed">Block Tags</summary>
 
-                        <div id="tags">
+                        <div id="block-tags">
                             <p>
-                                Planter boxes support any plant that can grow on the soil types
-                                defined by the block tags below. Because planter boxes are included
-                                in these tags, any modded plant that uses them to check for valid
-                                soil will automatically be compatible with planter boxes.
+                                Prior to MC 26.4, all mod tags used the assorted-discoveries namespace
+                                instead of assorteddiscoveries.
+                            </p>
+                            <p>
+                                The planter boxes are organized into two separate block tags.
+                                These tags are as follows:
+                            </p>
+                            <ul>
+                                <li><code>#assorteddiscoveries:nether_planter_boxes</code></li>
+                                <li><code>#assorteddiscoveries:overworld_planter_boxes</code></li>
+                            </ul>
+                            <p>
+                                By default, these tags are nested within the following block tags.
+                                Therefore, any plant that references these tags to validate soil blocks
+                                can be planted in the corresponding planter boxes.
                             </p>
                             <h3>Overworld Planter Box Soil Tags</h3>
                             <ul>
-                                <li><code>minecraft:dirt</code></li>
-                                <li><code>minecraft:supports_crops</code></li>
+                                <li><code>#minecraft:dirt</code></li>
+                                <li><code>#minecraft:supports_crops</code></li>
                             </ul>
                             <h3>Nether Planter Box Soil Tags</h3>
                             <ul>
-                                <li><code>minecraft:supports_warped_roots</code></li>
-                                <li><code>minecraft:supports_warped_fungus</code></li>
-                                <li><code>minecraft:supports_nether_wart</code></li>
-                                <li><code>minecraft:supports_nether_sprouts</code></li>
-                                <li><code>minecraft:supports_crimson_roots</code></li>
-                                <li><code>minecraft:supports_crimson_fungus</code></li>
-                                <li><code>assorteddiscoveries:supports_cindersnap_berry_bush (MC 26.3+)</code></li>
-                                <li><code>assorteddiscoveries:supports_frostbite_berry_bush (MC 26.3+)</code></li>
+                                <li><code>#minecraft:supports_warped_roots</code></li>
+                                <li><code>#minecraft:supports_warped_fungus</code></li>
+                                <li><code>#minecraft:supports_nether_wart</code></li>
+                                <li><code>#minecraft:supports_nether_sprouts</code></li>
+                                <li><code>#minecraft:supports_crimson_roots</code></li>
+                                <li><code>#minecraft:supports_crimson_fungus</code></li>
+                                <li><code>#assorteddiscoveries:supports_cindersnap_berry_bush (MC 26.3+)</code></li>
+                                <li><code>#assorteddiscoveries:supports_frostbite_berry_bush (MC 26.3+)</code></li>
                             </ul>
                         </div>
                     </details>

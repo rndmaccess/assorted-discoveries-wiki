@@ -182,7 +182,7 @@
                     </dl>
                     <p>
                         For more information on adding valid spread sources for
-                        podzol and mycelium conversion, see <a href="#block-tags">Block tags</a>.
+                        podzol and mycelium conversion, see the <a href="#block-tags">Block tags section</a>.
                     </p>
 
                     <h3>Creating New Plants</h3>
@@ -253,12 +253,16 @@
                         <summary class="collapsed">Block Tags</summary>
 
                         <p id="block-tags">
-                            To expand the blocks that act as valid spread sources for converting dirt slabs
-                            into mycelium or podzol slabs, add your blocks to the following tags:
+                            Prior to MC 26.4, all mod tags used the assorted-discoveries namespace
+                            instead of assorteddiscoveries.
+                        </p>
+                        <p>
+                            As of MC 26.3, blocks that act as valid spread sources for converting dirt slabs
+                            into mycelium or podzol slabs are determined by the following tags:
                         </p>
                         <ul>
-                            <li><code>#c:mycelium</code>: Blocks that dirt slabs recognize as bordering mycelium.</li>
-                            <li><code>#c:podzol</code>: Blocks that dirt slabs recognize as bordering podzol.</li>
+                            <li><code>#assorteddiscoveries:mycelium_spead_sources</code>: Blocks that dirt slabs recognize as bordering mycelium.</li>
+                            <li><code>#assorteddiscoveries:podzol_spread_sources</code>: Blocks that dirt slabs recognize as bordering podzol.</li>
                         </ul>
                     </details>
                 </div>
